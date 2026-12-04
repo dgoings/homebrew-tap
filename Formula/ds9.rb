@@ -1,0 +1,33 @@
+# typed: strict
+# frozen_string_literal: true
+
+# Homebrew formula for DS9, rendered by scripts/render-formula from packaging/ds9.rb.tmpl in dgoings/ds9.
+class Ds9 < Formula
+  desc "Run coding agents in Docker sandboxes on your Mac or in Docker's cloud"
+  homepage "https://github.com/dgoings/ds9"
+  url "https://github.com/dgoings/ds9/releases/download/v0.1.0/ds9-0.1.0.tar.gz"
+  sha256 "dbe769f71b579e4ed2426246a2902c9396ce1bd02be97ee22c304c8536870d93"
+  license "FSL-1.1-MIT"
+
+  depends_on :macos
+  depends_on "node"
+
+  def install
+    # The source runs as it is on Homebrew's node: nothing is compiled.
+    libexec.install Dir["*"]
+    bin.install_symlink libexec/"bin/ds9"
+  end
+
+  def caveats
+    <<~EOS
+      DS9 runs its sandboxes with Docker's sbx, a cask that this formula
+      can't depend on. Install it, then set up your accounts:
+        brew install docker/tap/sbx
+        ds9 setup
+    EOS
+  end
+
+  test do
+    assert_match version.to_s, shell_output("#{bin}/ds9 version")
+  end
+end
