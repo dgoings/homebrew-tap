@@ -5,8 +5,8 @@
 class Ds9 < Formula
   desc "Run coding agents in Docker sandboxes on your Mac or in Docker's cloud"
   homepage "https://github.com/dgoings/ds9"
-  url "https://github.com/dgoings/ds9/releases/download/v0.1.0/ds9-0.1.0.tar.gz"
-  sha256 "dbe769f71b579e4ed2426246a2902c9396ce1bd02be97ee22c304c8536870d93"
+  url "https://github.com/dgoings/ds9/releases/download/v0.1.1/ds9-0.1.1.tar.gz"
+  sha256 "2bc243b22e2f5e6a5a12428942b8e4cd4e48dcf21ab138975950a0b9b16c9ba6"
   license "FSL-1.1-MIT"
 
   depends_on :macos
