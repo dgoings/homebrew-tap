@@ -8,25 +8,25 @@ class Workbook < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/dgoings/workbook/releases/download/v0.7.0/workbook_0.7.0_darwin_arm64.tar.gz"
-      sha256 "c413b623ba25ed47353a7d63a492990b4a732cd4fcde27c68103544c16348912"
+      url "https://github.com/dgoings/workbook/releases/download/v0.7.1/workbook_0.7.1_darwin_arm64.tar.gz"
+      sha256 "fec0372a03e0e9df40a18e26ee759fed9492686931b72f63c6873821c9033735"
     end
 
     on_intel do
-      url "https://github.com/dgoings/workbook/releases/download/v0.7.0/workbook_0.7.0_darwin_amd64.tar.gz"
-      sha256 "b49bf4091b718f725d894027ab766bfee84bad110b80aa45465c0833a976ed50"
+      url "https://github.com/dgoings/workbook/releases/download/v0.7.1/workbook_0.7.1_darwin_amd64.tar.gz"
+      sha256 "f68ded8583e358a46a0d28d8f1300406b9ea0bebf28fab80a91415819d0c6208"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dgoings/workbook/releases/download/v0.7.0/workbook_0.7.0_linux_arm64.tar.gz"
-      sha256 "ce2b4f26f6f51d380ac2e7e8f56ca46b753a9fa25f238931cb565c489cbdc9ea"
+      url "https://github.com/dgoings/workbook/releases/download/v0.7.1/workbook_0.7.1_linux_arm64.tar.gz"
+      sha256 "1dc78d77afacf2f8e05f0590dca5db6668e6d61bf4d430552fcbdd533baab503"
     end
 
     on_intel do
-      url "https://github.com/dgoings/workbook/releases/download/v0.7.0/workbook_0.7.0_linux_amd64.tar.gz"
-      sha256 "f74c5dd4babac31aa1c2f85b199b66130c8365364791402fa996f7912f859591"
+      url "https://github.com/dgoings/workbook/releases/download/v0.7.1/workbook_0.7.1_linux_amd64.tar.gz"
+      sha256 "5a1703aeca80e5653740c8baf1f66122c4de5b68353d49ee5d2086edcec494b2"
     end
   end
 
